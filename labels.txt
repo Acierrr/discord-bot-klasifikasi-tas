@@ -1,0 +1,5 @@
+0 Backpack
+1 Tas Pinggang
+2 Shoulder bag
+3 Tote bag
+4 Wristlet
